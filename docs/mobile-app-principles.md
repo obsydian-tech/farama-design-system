@@ -114,4 +114,4 @@ Two curves are used: a springy one, `cubic-bezier(.32,1.35,.5,1)`, for things a 
 
 ## What is decided and what is not
 
-The three people, their tabs and the jobs follow the recommended start for Farama: one produce buyer and about ten vegetable growers, from planting to paid. That start is not agreed yet. How people sign in is not agreed either; the first screen shows one way that needs no password.
+The three people, their tabs and the jobs follow the recommended start for Farama: one produce buyer and about ten vegetable growers, from planting to paid. That start is not agreed yet. How people sign in is not agreed either; the first screen shows one way that needs no password. Keep it to the logo, one box and one main button, like the website.
