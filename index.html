@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farama design system</title>
+<link rel="icon" href="assets/farama-app-icon.png">
+<link rel="stylesheet" href="styles/tokens.css"><link rel="stylesheet" href="styles/farama.css">
+<style>
+body{margin:0}.wrap{max-width:1180px;margin:0 auto;padding:40px 20px 80px}
+header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+h1{margin:0;font:var(--font-heading-xxlarge)}h2{margin:56px 0 0;font:var(--font-heading-large)}h3{margin:28px 0 10px;font:var(--font-heading-small)}
+header p,nav{margin:12px 0 0;font:var(--font-body)}nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.box{overflow:auto;border:1px solid var(--color-border);border-radius:16px}iframe{display:block;border:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div><h1>Farama design system</h1><p>Every piece of the website and the phone app. All names and amounts are made up.</p></div><button class="fm-button" id="theme" type="button">Show dark</button></header>
+<nav aria-label="Start here"><a class="fm-link" href="phone-app/">Phone app to tap through</a><a class="fm-link" href="docs/design-rules.md">Design rules</a><a class="fm-link" href="docs/mobile-app-principles.md">Mobile app principles</a></nav>
+<main id="all"></main>
+</div>
+<script>
+(async () => {
+  const all = document.getElementById('all'), root = document.documentElement, frames = [];
+  const css = ['styles/tokens.css', 'styles/farama.css'].map(f => `<link rel="stylesheet" href="${new URL(f, location)}">`).join('');
+  const draw = f => { f.el.srcdoc = `<!doctype html><html lang="en" data-theme="${root.dataset.theme}"><head><meta charset="utf-8">${css}</head><body>${f.html}</body></html>`; };
+  const seen = new IntersectionObserver(list => list.forEach(async x => { if (!x.isIntersecting) return; seen.unobserve(x.target); const f = frames.find(y => y.el === x.target); f.html = await (await fetch(`components/${f.name}/preview.html`)).text(); draw(f); }), { rootMargin: '600px' });
+  for (const [group, pieces] of await (await fetch('components/index.json')).json()) {
+    all.insertAdjacentHTML('beforeend', `<h2>${group}</h2>`);
+    for (const [name, width, height] of pieces) {
+      all.insertAdjacentHTML('beforeend', `<h3>${name} <a class="fm-link" href="components/${name}/README.md">Rules</a></h3><div class="box"><iframe title="${name}" style="width:${width}px;height:${height}px"></iframe></div>`);
+      const el = all.lastElementChild.firstElementChild; frames.push({ name, el }); seen.observe(el);
+    }
+  }
+  document.getElementById('theme').onclick = e => { const dark = root.dataset.theme !== 'dark'; root.dataset.theme = dark ? 'dark' : 'light'; e.target.textContent = dark ? 'Show light' : 'Show dark'; frames.filter(f => f.html).forEach(draw); };
+})();
+</script>
+</body>
+</html>
