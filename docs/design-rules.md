@@ -7,8 +7,9 @@ Farama helps a grower and a buyer agree what to grow, then follow it from planti
 | You want | Look at |
 | --- | --- |
 | To see the phone app working | PhoneTryIt, and "Mobile app principles" |
-| To see the website | DesktopWeb, DesktopPlanCrop, DesktopPayments, DesktopGrower |
-| To see it in a phone browser | PhoneBrowser |
+| To click through the website | WebTryIt, and "Web principles" |
+| To see its pages on a computer | DesktopToday, DesktopWeb, DesktopPlanCrop, DesktopPayments |
+| To see its pages in a phone browser | PhoneBrowserBuyer, PhoneBrowserGrower, PhoneBrowser |
 | One piece, with its states and rules | The pieces, by group |
 
 ## Three places, one look

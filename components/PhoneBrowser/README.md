@@ -1,5 +1,4 @@
-The same website in a phone browser. Nothing to install.
+The pages people open from a message, in a phone browser.
 
-- Used for links sent by message, and for a buyer away from the desk.
-- The side menu opens from the menu button. Table rows become cards.
-- The main button stays at the bottom.
+- Nothing to install and no account needed to read or answer.
+- The button to send stays at the bottom while the page moves.

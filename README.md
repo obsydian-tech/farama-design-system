@@ -8,7 +8,7 @@ How Farama looks and behaves on a computer, in a phone browser and in the phone 
 npx serve .
 ```
 
-Then open the address it prints. The first page shows every piece, in light and dark. `/phone-app/` is the phone app you can tap through.
+Then open the address it prints. The first page shows every piece, in light and dark. `/website/` is the website you can click through, as a computer or a phone browser shows it. `/phone-app/` is the phone app you can tap through.
 
 ## What is here
 
@@ -18,8 +18,10 @@ Then open the address it prints. The first page shows every piece, in light and 
 | `styles/farama.css` | The look of every piece. All class names start with `fm-` |
 | `tokens.json` | The same colours and sizes as data |
 | `components/` | One folder for each piece: an example and its rules |
+| `website/` | The website to click through. Buyers, growers, and a grower with a link |
 | `phone-app/` | The phone app to tap through. Growers, buyers and the people who visit farms |
 | `docs/design-rules.md` | Colour, letters, words, icons and movement |
+| `docs/web-principles.md` | The rules for the website, on a computer and in a phone browser |
 | `docs/mobile-app-principles.md` | The rules for the phone app |
 | `fonts/`, `assets/` | Fonts and logos |
 
