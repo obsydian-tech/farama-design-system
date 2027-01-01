@@ -1,31 +1,106 @@
 [
  [
-  "On each screen",
+  "Website on a computer",
   [
    [
-    "DesktopGrower",
-    1360,
-    1030
+    "WebTryIt",
+    1328,
+    940
    ],
    [
-    "DesktopPayments",
-    1360,
-    770
-   ],
-   [
-    "DesktopPlanCrop",
-    1360,
-    1130
+    "DesktopToday",
+    1328,
+    1788
    ],
    [
     "DesktopWeb",
-    1360,
-    1240
+    1328,
+    2018
+   ],
+   [
+    "DesktopPlanCrop",
+    1328,
+    2108
+   ],
+   [
+    "DesktopGrowers",
+    1328,
+    1628
+   ],
+   [
+    "DesktopGrower",
+    1328,
+    1568
+   ],
+   [
+    "DesktopDeliveries",
+    1328,
+    1870
+   ],
+   [
+    "DesktopPayments",
+    1328,
+    2170
+   ],
+   [
+    "DesktopAnswer",
+    1328,
+    1708
+   ],
+   [
+    "DesktopCrops",
+    1328,
+    2170
+   ],
+   [
+    "DesktopGrowerPayments",
+    1328,
+    646
+   ],
+   [
+    "DesktopFinding",
+    1328,
+    1930
+   ],
+   [
+    "DesktopSettings",
+    1328,
+    1206
+   ],
+   [
+    "DesktopStates",
+    1328,
+    1950
+   ],
+   [
+    "DesktopSignIn",
+    1328,
+    1668
+   ]
+  ]
+ ],
+ [
+  "Website in a phone browser",
+  [
+   [
+    "PhoneBrowserBuyer",
+    1296,
+    1908
+   ],
+   [
+    "PhoneBrowserGrower",
+    1296,
+    1908
    ],
    [
     "PhoneBrowser",
-    960,
-    930
+    1296,
+    972
+   ],
+   [
+    "PhoneBrowserStates",
+    1296,
+    972
    ]
   ]
  ],
