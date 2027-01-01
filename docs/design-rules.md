@@ -16,8 +16,8 @@ Farama helps a grower and a buyer agree what to grow, then follow it from planti
 
 | Place | For | Shape |
 | --- | --- | --- |
-| Website on a computer | Planning a season, prices, payments, reports | Side menu, tables, a panel from the right |
-| Website in a phone browser | Opening a link, a quick look | Menu button, rows instead of tables, button at the bottom |
+| Website on a computer | Planning a season, prices, payments, reports | Words across the top, lines and tables, a panel from the right |
+| Website in a phone browser | Opening a link, a quick look | The same words under the logo, rows instead of tables |
 | Phone app | Recording, collecting, getting paid, with or without signal | Tabs, one job on Today, panels from the bottom |
 
 The same colours, words and icons are used in all three. Only the shape changes.
@@ -27,13 +27,23 @@ The same colours, words and icons are used in all three. Only the shape changes.
 | Colour | Job |
 | --- | --- |
 | Green | The main button, where you are, growing |
-| Deep green | The side menu on the website, the Today card in the app |
+| Deep green | The Today card in the app |
 | Harvest yellow | Picking. Nothing else |
 | Soil brown | Suggestions from the assistant, when it comes |
-| Cream | The page behind the white cards |
+| Cream | The page itself |
 | Red, amber, blue | Something failed or is late, needs a look, is good to know |
 
 Never use colour alone. Every state has a word and an icon.
+
+## Not like every other website
+
+Many new websites come out looking the same. Farama's own look comes from farming: a planner on a wall and a diary of the day.
+
+- No coloured menu down the side, and no icon beside every word.
+- No row of boxes with a big number in each. Say it in one sentence.
+- No page built from rounded white cards. Use a heading, a line and space.
+- No circles with initials. A name is enough.
+- No sign-in page split in two.
 
 ## Letters and numbers
 

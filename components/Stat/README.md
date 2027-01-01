@@ -6,6 +6,7 @@ One figure with its name and what it means.
 
 ## Do
 
+- On the website, say it in the sentence under the page title first. Use this only when a figure needs its own place.
 - Show four at most.
 - Open the list behind the figure when it is tapped.
 

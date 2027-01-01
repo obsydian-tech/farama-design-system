@@ -12,6 +12,7 @@ A white box that holds one thing.
 ## Do not
 
 - Put a card inside a card.
+- Put website pages in cards. Use a heading and a line.
 - Put everything in cards. A table is often easier to read.
 
 ## Parts

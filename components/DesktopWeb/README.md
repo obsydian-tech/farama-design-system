@@ -1,5 +1,5 @@
 The website on a computer: a buyer looks at the season.
 
-- What needs a person comes first, above the numbers.
-- Every crop sits on one row of months, so gaps and busy weeks stand out.
+- The figures are one sentence under the title, not a row of boxes.
+- Every crop sits under one row of months, with one line for today.
 - One green main button.

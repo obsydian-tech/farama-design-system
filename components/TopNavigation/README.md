@@ -1,17 +1,23 @@
-The bar at the top of the website: search, notifications and the person's account.
+The top of every page on the website: the logo, the places as plain words, search, notifications and the person's account.
 
 ## What to say
 
-- Say what search covers: "Search growers and crops".
+- One or two words for a place: Today, This season, Growers, Deliveries, Payments.
+- No icons beside the words.
 
 ## Do
 
-- Keep it on screen while the page moves.
-- Show the name of the farm or business being worked in.
+- Mark the place you are in with bold words and a thick green line.
+- Show a small number on Today only, for things that wait for an answer.
+- Keep the same words in view on a phone, in a row under the logo.
+- Keep Settings in the account menu.
 
 ## Do not
 
-- Put page buttons in it.
+- Add a menu down the side.
+- Hide the places behind a menu button.
+- Put more than six places in it.
+- Fill it with colour.
 
 ## Parts
 
