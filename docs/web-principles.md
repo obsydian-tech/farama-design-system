@@ -74,6 +74,12 @@ Never show an empty table. Say what will appear here and give the one button tha
 
 Show grey blocks where the content will be, in the same sizes, so nothing jumps. If it takes longer than about ten seconds, say so and offer to try again.
 
+### 11. Signing in is one small card
+
+The logo, a card, one box and one main button, near the top of a plain page. Nothing else: no picture, no slogan, no split screen. The person came to work, not to be sold to. It looks the same on a phone.
+
+See DesktopSignIn.
+
 ## Sizes
 
 | | Computer | Small computer or tablet | Phone browser |
