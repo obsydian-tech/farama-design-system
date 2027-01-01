@@ -1,6 +1,6 @@
 # Web principles
 
-The website is one website. On a computer it has a side menu and tables. In a phone browser the same pages change shape to fit. Nobody builds a second website for phones.
+The website is one website. On a computer it has wide lines and tables. In a phone browser the same pages change shape to fit. Nobody builds a second website for phones.
 
 To try it, open WebTryIt and switch between "Computer" and "Phone browser".
 
@@ -18,9 +18,9 @@ If someone does a thing every day, outside, or without signal, it belongs in the
 
 ### 1. Start with what needs you
 
-Today opens on what is late and what is waiting for an answer. Totals come after. When nothing needs the person, Today says so.
+Today reads like a diary: what waits for you, then tomorrow, then the days after, then what already happened. There are no totals on it. When nothing needs the person, Today says so.
 
-See DesktopToday.
+See DesktopToday and DayList.
 
 ### 2. One main button on each page
 
@@ -42,11 +42,15 @@ Choose what each column becomes when you design the table. A column that does no
 
 See DesktopPayments beside PhoneBrowserBuyer.
 
-### 5. The menu is short
+### 5. The places are words across the top
 
-Five places for a buyer, three for a grower, and Settings at the bottom. The place you are in is marked with colour, a bar and bold words. In a phone browser the same menu slides in from the left.
+Five places for a buyer, three for a grower. They are plain words with no icons. The place you are in is bold with a thick green line under it. Settings and signing out are in the account menu.
+
+In a phone browser the same words sit in a row under the logo. Nothing is hidden behind a menu button. If a small phone cannot fit them, the row moves sideways and the place you are in is always in view.
 
 Only Today carries a number, and only for things that wait for an answer.
+
+See TopNavigation.
 
 ### 6. A link opens the answer, not a sign-in page
 
@@ -74,20 +78,36 @@ Never show an empty table. Say what will appear here and give the one button tha
 
 Show grey blocks where the content will be, in the same sizes, so nothing jumps. If it takes longer than about ten seconds, say so and offer to try again.
 
+### 11. Signing in is one small card
+
+The logo, a card, one box and one main button, near the top of a plain page. Nothing else: no picture, no slogan, no split screen. The person came to work, not to be sold to. It looks the same on a phone.
+
+See DesktopSignIn.
+
+### 12. Draw the season, do not list it
+
+The season page is a planting calendar: one row for each crop, months across the top, and one line for today through all of them. The figures are one sentence under the title.
+
+See PlantingCalendar.
+
+### 13. Lines and space, not boxes
+
+A page is a title, a line, and what is on it. White boxes are only for things that open over the page, a paper such as a slip, and the sign-in card. No rows of number boxes, no circles with initials, no coloured bar down the side. Those are what make new websites look alike.
+
 ## Sizes
 
 | | Computer | Small computer or tablet | Phone browser |
 | --- | --- | --- | --- |
 | Width of the page | Over 1100 | 761 to 1100 | 760 and under |
-| Side menu | 232 wide | 200 wide | Opens from the button |
+| Places | In the top line, 68 tall | In the top line, closer together | In a row under the logo |
 | Space at the sides | 32 | 20 | 16 |
-| Cards side by side | Up to 4 | Up to 3 | 2 for short numbers, 1 for the rest |
+| Names beside the planting calendar | 200 wide | 150 wide | Above each bar |
 | Side column | 320 wide | Moves below | Moves below |
 | Tables | Columns | Columns | Lines |
 | Forms open | From the right, 480 wide | From the right, 480 wide | From the bottom |
 | Buttons | 40 high, 32 in a table | 40 high, 32 in a table | 44 or higher |
 | Text in boxes | 14 | 14 | 16, so the phone does not zoom in |
-| Page title | 28 | 28 | 24 |
+| Page title | 32 | 32 | 28 |
 
 The content stops growing at 1240 wide. Lines of reading text stop at about 70 letters.
 
@@ -98,7 +118,6 @@ The content stops growing at 1240 wide. Lines of reading text stop at about 70 l
 | A page opens | Each part fades in and rises by 10 | 260 ms, 40 ms apart |
 | A form opens on a computer | Slides in from the right | 320 ms |
 | A form opens in a phone browser | Comes up from the bottom | 320 ms |
-| The menu opens on a phone | Slides in from the left | 300 ms |
 | A small list or message opens | Fades in and rises by 10 | 200 ms |
 | Anything closes | The way it came, a little faster | 220 ms |
 

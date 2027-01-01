@@ -1,5 +1,5 @@
 The first page after signing in.
 
-- Late things first, then questions waiting for an answer, then tomorrow.
-- Totals come last. They are for looking, not for doing.
-- The grower sees one job, not a table.
+- It reads like a diary: what waits for you, tomorrow, the days after, then what already happened.
+- No totals. They are on their own pages.
+- The grower sees one job first.

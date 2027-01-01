@@ -15,7 +15,7 @@
    [
     "DesktopWeb",
     1328,
-    2018
+    1628
    ],
    [
     "DesktopPlanCrop",
@@ -75,7 +75,7 @@
    [
     "DesktopSignIn",
     1328,
-    1668
+    2230
    ]
   ]
  ],
@@ -216,6 +216,16 @@
     "SeasonStrip",
     960,
     834
+   ],
+   [
+    "PlantingCalendar",
+    1240,
+    1080
+   ],
+   [
+    "DayList",
+    1100,
+    900
    ]
   ]
  ],
@@ -428,19 +438,14 @@
     232
    ],
    [
-    "SideNavigation",
-    880,
-    420
-   ],
-   [
     "Tabs",
     900,
     210
    ],
    [
     "TopNavigation",
-    960,
-    230
+    1240,
+    444
    ]
   ]
  ],
